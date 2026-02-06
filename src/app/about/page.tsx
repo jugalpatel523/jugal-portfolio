@@ -203,7 +203,7 @@ export default function AboutPage() {
                 {/* CTA */}
                 <div className="mt-8 flex flex-wrap gap-3">
                   <a
-                    href="/resume.pdf"
+                    href="public/Resume.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="rounded-md bg-white px-5 py-2 text-sm font-medium text-black hover:bg-gray-200 transition"
