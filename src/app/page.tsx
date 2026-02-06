@@ -44,7 +44,7 @@ export default function HomePage() {
             </a>
 
             <a
-              href="public/Resume.pdf"
+              href="/Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-md border border-white/30 px-5 py-2 text-sm text-white hover:bg-white hover:text-black transition"
